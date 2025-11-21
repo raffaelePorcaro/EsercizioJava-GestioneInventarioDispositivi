@@ -20,12 +20,8 @@ public class Main {
 		metodoStatico(smartphone);
 		
 		System.out.println("");
-		
-		System.out.println(computer);
-		System.out.println(smartphone);
-		
-		System.out.println("");
-		
+	
+
 		inventario.aggiungiDispositivo(computer);
 		inventario.aggiungiDispositivo(smartphone);
 		
