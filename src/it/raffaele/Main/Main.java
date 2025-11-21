@@ -38,6 +38,12 @@ public class Main {
 		System.out.println("");
 
 		SistemiOperativi.WINDOWS.stampaSistemaOperativo();
+	
+		System.out.println("");
+
+		inventario.stampaDettagliDispositivo(computer);
+		inventario.stampaDettagliDispositivo(smartphone);
+
 
 	}
 

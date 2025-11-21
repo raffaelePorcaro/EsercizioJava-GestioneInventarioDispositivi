@@ -81,12 +81,16 @@ public class Smartphone extends Dispositivo {
 
 
 
-
 	@Override
 	public String toString() {
 		return super.toString() + "[dimensioneSchermo=" + dimensioneSchermo + ", fotocameraPixels=" + fotocameraPixels
 				+ ", batteria=" + batteria + "]";
 	}
+
+
+
+
+
 
 
 }

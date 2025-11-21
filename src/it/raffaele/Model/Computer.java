@@ -11,8 +11,6 @@ public class Computer extends Dispositivo{
 	private String indirizzoIP;
 	
 	
-	
-	
 	public Computer() {}
 
 
@@ -55,20 +53,18 @@ public class Computer extends Dispositivo{
 	}
 
 	
-	
-
-	
-
 	public String getIndirizzoIP() {
 		return indirizzoIP;
 	}
 
 
+	
 	public void setIndirizzoIP(String indirizzoIP) {
 		this.indirizzoIP = indirizzoIP;
 	}
 
 
+	
 	@Override
 	public void inserisciPeriferica() {
 		System.out.println("Hai inserito una periferica a: " +this.getModello());
@@ -87,8 +83,5 @@ public class Computer extends Dispositivo{
 	public String toString() {
 		return super.toString() + "[ram=" + ram + ", cpu=" + cpu + ", gpu=" + gpu + ", indirizzoIP=" + indirizzoIP + "]";
 	}
-
-	
-	
 
 }
