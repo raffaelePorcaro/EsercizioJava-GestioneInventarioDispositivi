@@ -22,13 +22,17 @@ public class GestioneInventario {
 
 	}
 
-
-
-	public void stampaDettagliDispositivo(Dispositivo d) {
+public void stampaDettagliDispositivo(Dispositivo d) {
 	    System.out.println(d.toString());
 	    
 	}
-
+	
+	public void stampaInventario() {
+		System.out.println("INVENTARIO:");
+		for(Dispositivo d : inventario) {
+			 System.out.println(d);
+		}
+	}
 }
 
 

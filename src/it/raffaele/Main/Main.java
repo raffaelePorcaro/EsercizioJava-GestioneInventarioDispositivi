@@ -1,4 +1,6 @@
 package it.raffaele.Main;
+import java.util.ArrayList;
+
 import it.raffaele.Model.Computer;
 import it.raffaele.Model.Dispositivo;
 import it.raffaele.Model.GestioneInventario;
@@ -9,6 +11,7 @@ public class Main {
 
 	public static void main(String[] args) {
 
+		
 	    GestioneInventario inventario = new GestioneInventario();
 
 		
@@ -38,11 +41,38 @@ public class Main {
 		System.out.println("");
 
 		inventario.stampaDettagliDispositivo(computer);
-		inventario.stampaDettagliDispositivo(smartphone);
-
+		inventario.stampaDettagliDispositivo(smartphone);		
+		
+		System.out.println("");
+		
+		inventario.aggiungiDispositivo(smartphone);
+		inventario.aggiungiDispositivo(smartphone);
+		inventario.aggiungiDispositivo(computer);
+		inventario.aggiungiDispositivo(computer);
+		inventario.aggiungiDispositivo(smartphone);
+		
+		System.out.println("");
+		
+		
+		inventario.stampaInventario();
+		
+		System.out.println("");
+		
+		inventario.rimuoviDispositivo(smartphone);
+		
+		System.out.println("");
+		inventario.stampaInventario();
 
 	}
+	
 
+	/*
+	public static void stampaInventario(ArrayList<Dispositivo> inventario) {
+	System.out.println("INVENTARIO:");
+		for(Dispositivo d : inventario) {
+			 System.out.println(d);
+		}
+	}*/
 	
 public static void metodoStatico(Dispositivo d) {
 		if (d instanceof Computer) {
@@ -57,11 +87,4 @@ public static void metodoStatico(Dispositivo d) {
 	        System.out.println("Non è ne un computer ne uno smartphone");
 	    }
 	}
-	
-
-
-
-
-
-
 }
