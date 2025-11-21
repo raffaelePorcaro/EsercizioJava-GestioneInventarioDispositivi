@@ -23,7 +23,6 @@ public class Main {
 		metodoStatico(smartphone);
 		
 		System.out.println("");
-	
 
 		inventario.aggiungiDispositivo(computer);
 		inventario.aggiungiDispositivo(smartphone);
@@ -66,14 +65,13 @@ public class Main {
 	}
 	
 
-	/*
-	public static void stampaInventario(ArrayList<Dispositivo> inventario) {
+/*	
+ * public static void stampaInventario(GestioneInventario inventario) {
 	System.out.println("INVENTARIO:");
 		for(Dispositivo d : inventario) {
 			 System.out.println(d);
-		}
-	}*/
-	
+}*/
+
 public static void metodoStatico(Dispositivo d) {
 		if (d instanceof Computer) {
 	        Computer c = (Computer) d;
