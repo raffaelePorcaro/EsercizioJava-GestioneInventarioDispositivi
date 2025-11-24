@@ -64,22 +64,13 @@ public class Smartphone extends Dispositivo {
 	}
 
 
-	
-	
-	@Override
+
 	public void mandaMessaggio() {
 		System.out.println("Hai mandato un messaggio con : " + this.getModello() );
-		
-		
-	}
-
-	@Override
-	public void inserisciPeriferica() {
-		System.out.println("Non puoi inserire una periferica in uno smarthphone");
-		
 	}
 
 
+	
 
 	@Override
 	public String toString() {

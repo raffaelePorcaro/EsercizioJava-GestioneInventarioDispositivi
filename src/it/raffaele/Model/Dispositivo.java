@@ -2,7 +2,7 @@ package it.raffaele.Model;
 
 import it.raffaele.enumerazione.SistemiOperativi;
 
-public abstract class Dispositivo {
+public class Dispositivo {
 	
 	private String nome;
 	private String modello;
@@ -51,13 +51,8 @@ public abstract class Dispositivo {
 
 
 	
-	public abstract void inserisciPeriferica();
 	
-	
-	public abstract void mandaMessaggio();
-	
-
-@Override
+	@Override
 	public String toString() {
 		return "[nome=" + nome + ", modello=" + modello + ", indirizzoIP=" + "]";
 	}

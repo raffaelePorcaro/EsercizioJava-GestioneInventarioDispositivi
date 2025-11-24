@@ -64,18 +64,10 @@ public class Computer extends Dispositivo{
 	}
 
 
-	
-	@Override
+
 	public void inserisciPeriferica() {
 		System.out.println("Hai inserito una periferica a: " +this.getModello());
 
-	}
-
-
-	//
-	@Override
-	public void mandaMessaggio() {
-		System.out.println("Hai inviato un messaggio con: "+ this.getModello());
 	}
 
 

@@ -4,14 +4,26 @@ import java.util.ArrayList;
 
 public class GestioneInventario {
 	
-	ArrayList<Dispositivo> inventario = new ArrayList<>();
+	
+	private ArrayList<Dispositivo> inventario = new ArrayList<>();
 
 	
 	
+	public ArrayList<Dispositivo> getInventario() {
+		return inventario;
+	}
+
+
+	public void setInventario(ArrayList<Dispositivo> inventario) {
+		this.inventario = inventario;
+	}
+
+
 	public void aggiungiDispositivo(Dispositivo d) {
 		inventario.add(d);
 		System.out.println("Il dispositivo /" + d.getModello() + "/ è stato aggiunto all'inventario");
 	}
+	
 	
 	
 	public void rimuoviDispositivo(Dispositivo d) {
@@ -20,6 +32,7 @@ public class GestioneInventario {
 	}
 
 
+	
 	public void stampaDettagliDispositivo(Dispositivo d) {
 	    System.out.println(d.toString());
 	}
