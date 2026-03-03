@@ -40,6 +40,7 @@ public class GestioneInventario {
 	
 	public void stampaInventario() {
 		System.out.println("INVENTARIO:");
+		
 		for(Dispositivo d : inventario) {
 			 System.out.println(d);
 		}

@@ -70,7 +70,6 @@ public class Main {
 
 	public static void calcolaSistemiOperativi(GestioneInventario inventario) {
 		int android = 0, window = 0 , ios = 0, linux = 0, macos = 0;
-		
 			for(Dispositivo d : inventario.getInventario()){
 				switch(d.getSistemaOperativo()) {
 				case ANDROID -> android++;
@@ -82,16 +81,12 @@ public class Main {
 		}
 			
 			System.out.println("");
-			System.out.println("SistemiOperativi");
-			System.out.println("Android: " + android + "\nwindow: " + window  + "\nios : " + ios + "\nlinux: " +linux + "\nMacos: " + macos);
-	  }
+			System.out.println("SistemiOperativi:");
+			System.out.println("Android: " + android + "\nwindows: " + window  + "\nios : " + ios + "\nlinux: " +linux + "\nMacos: " + macos);
+	}
 
 
 
-	
-	
-	
-	
 	public static void metodoStatico(Dispositivo d) {
 		if (d instanceof Computer) {
 	        Computer c = (Computer) d;
